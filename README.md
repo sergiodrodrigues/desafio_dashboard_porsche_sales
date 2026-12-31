@@ -9,7 +9,7 @@ Dashboard estática e interativa para explorar as 100 vendas da base Porsche san
 
 ## Agente Usado
 
-Hermes Agente
+Hermes Agent com Claude Code CLI
 
 ## Prompt 
 
