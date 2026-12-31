@@ -63,3 +63,6 @@ Depois da atualização, confirme que a dashboard abre no navegador, que os filt
 
 HTML, CSS e JavaScript sem dependências externas. Os gráficos são construídos no próprio ficheiro (SVG e elementos HTML); o layout adapta-se a ecrãs menores. A identidade visual usa fundo escuro, detalhes vermelhos e tipografia Arial/Helvetica.
 
+## Publicação em github Pages
+
+https://sergiodrodrigues.github.io/desafio_dashboard_porsche_sales/
