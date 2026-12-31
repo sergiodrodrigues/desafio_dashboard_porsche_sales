@@ -7,6 +7,18 @@ Dashboard estática e interativa para explorar as 100 vendas da base Porsche san
 - [`dashboard_porsche_html.html`](dashboard_porsche_html.html) — dashboard completa, num único ficheiro HTML.
 - [`dados.xlsx`](dados.xlsx) — base original, com dados crus e respetivas versões sanitizadas na folha `Sanitized`.
 
+## Agente Usado
+
+Hermes Agente
+
+## Prompt 
+
+> Atue como um profissional em desenvolvimento de Web. A partir da planilha dados.xlsx, crie uma dashboard em HTML único no Canvas, com filtros e três perguntas respondidas em gráfico.
+
+> Compare com a dashboard com 'https://digitalinnovationone.github.io/dashboard_porsche_sales/'
+
+> Recrie de novo a dashboard.
+
 ## O que a dashboard mostra
 
 Indicadores no topo:
@@ -28,7 +40,7 @@ Filtros combináveis: ano da venda, modelo, estado e método de pagamento. O bot
 
 Não é necessário instalar dependências nem iniciar um servidor. Abra `dashboard_porsche_html.html` num navegador moderno. Para executar localmente, também pode abrir o ficheiro diretamente no navegador a partir do gestor de ficheiros.
 
-A dashboard é autocontida: os registos usados estão incorporados no JavaScript do HTML. O ficheiro Excel não é carregado em tempo de execução. Para publicar, carregue o HTML para um alojamento de conteúdo estático, como GitHub Pages ou Netlify, e use o endereço fornecido pelo serviço. A publicação e o link ainda dependem desse passo de alojamento.
+A dashboard é autocontida: os registos usados estão incorporados no JavaScript do HTML. O ficheiro Excel não é carregado em tempo de execução.
 
 ## Dados e regras de leitura
 
